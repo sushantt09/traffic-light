@@ -1,0 +1,36 @@
+   .light-btn {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #333;
+    background-color: white;
+    color: darkgray;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .light-btn:hover {
+    transform: scale(1.05);
+  }
+  
+  .light-btn-red {
+    background-color: red !important;
+  }
+  
+  .light-btn-yellow {
+    background-color: yellow !important;
+  }
+  
+  .light-btn-green {
+    background-color: green !important;
+  }
+  
+  .div-center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    min-height: 50vh;
+  }
+  
